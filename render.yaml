@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: fintrack-api
+    runtime: docker
+    rootDir: backend
+    envVars:
+      - key: DATABASE_URL
+        sync: false
+      - key: JWT_SECRET
+        generateValue: true
+      - key: SECURE_COOKIE
+        value: "true"
+      - key: ORIGIN
+        sync: false

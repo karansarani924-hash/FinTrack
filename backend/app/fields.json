@@ -1,0 +1,14 @@
+{
+  "accounts": "name;kind:Saving|Current|Cash wallet|Credit card|Digital wallet|Fixed deposit|Demat;opening:signed;archived:bool",
+  "categories": "name;kind:Expense|Income",
+  "transactions": "account:accounts;kind:Expense|Income;amount:money;category:cat;date:date;description;method:UPI|Cash|Debit card|Credit card|Net banking|Bank transfer|Wallet;notes:?;tags:?;receipt:receipts?",
+  "transfers": "source:accounts;destination:accounts;amount:money;date:date",
+  "budgets": "month:month;category:cat;amount:money",
+  "goals": "name;amount:money;saved:zero;target:date;priority:Normal|High|Low;completed:bool",
+  "contributions": "goal:goals;date:date;amount:money;kind:Deposit|Withdraw",
+  "investments": "name;symbol:?;kind:Stocks|Mutual funds|ETF|Fixed deposit|Gold|Cryptocurrency|PPF|Other;date:date;quantity:qty;price:money;current:zero",
+  "prices": "investment:investments;date:date;price:money",
+  "sales": "investment:investments;date:date;quantity:qty;price:money",
+  "ipos": "name;account:accounts;opening:date;closing:date;date:date;allotment:date;listing:date;lot_size:int;lots:int;issue:money;listing_price:zero;amount:money;status:Applied|Mandate pending|Amount blocked|Allotted|Not allotted|Funds released|Listed;blocked:zero;debited:zero;released:zero;realized:signed",
+  "subscriptions": "name;amount:money;frequency:Monthly|Weekly|Quarterly|Annual;next:date;category:cat;account:accounts;inactive:bool"
+}
